@@ -1,0 +1,10 @@
+2026-06-16 15:53:50,646 - ERROR - GROQ_API_KEY não encontrada no .env
+2026-06-16 15:54:04,515 - INFO - Cliente Groq inicializado com sucesso
+2026-06-16 15:54:04,515 - INFO - ================================================================================
+2026-06-16 15:54:04,515 - INFO - INICIANDO PIPELINE C3
+2026-06-16 15:54:04,516 - INFO - ================================================================================
+2026-06-16 15:54:04,516 - INFO - C2 Pipeline executado: classe=Sushi, confiança=0.3853
+2026-06-16 15:54:04,516 - INFO - Iniciando chamada à LLM via Groq...
+2026-06-16 15:54:06,517 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-16 15:54:06,527 - INFO - LLM respondeu com sucesso | Latência: 2.01s | Tokens: 778
+2026-06-16 15:54:06,528 - INFO - Pipeline C3 executado com sucesso
