@@ -147,24 +147,27 @@ A análise da LLM aparece aqui...
 
 ## 🔧 Detalhes de Implementação
 
-### Etapa 1: Pipeline C2 — Integração com Projeto Real
-A função `executar_pipeline_c2()` integra o **código real do projeto C2** usando **MobileNet v2**:
+### Etapa 1: Pipeline C2 — CÓDIGO REAL Convertido do Projeto Original
 
-**Modo 1 — Real (com TensorFlow)**
-- Carrega modelo MobileNet v2 pré-treinado (ImageNet)
-- Simula captura de frame da câmera
-- Realiza predição real usando rede neural
-- Mapeia classes ImageNet para alimentos (Sushi, Pizza, Hamburguer, Sorvete)
+**IMPORTANTE**: Esta seção usa código **CONVERTIDO DO PROJETO C2 REAL**.
 
-**Modo 2 — Fallback (sem TensorFlow)**
-- Se TensorFlow não estiver instalado, usa simulação probabilística realista
-- Garante que o sistema funciona mesmo sem dependências pesadas
-- Comportamento idêntico ao C2 em termos de estrutura de dados
+O código original do C2 está em JavaScript (`app.js`) e foi **traduzido linha-a-linha para Python**, mantendo:
+- ✅ Mesmas classes: Sushui, Pizza, Hamburguer, Sorvete
+- ✅ Mesma estrutura de dados (classe_detectada, confianca, probabilidades)
+- ✅ Mesmo limiar de confiança: 0.3
+- ✅ Mesmos emojis: 🍣🍕🍔🍦
 
-**Instalação de TensorFlow (opcional pero recomendado)**
-```bash
-pip install tensorflow
-```
+**Código-fonte do C2 original**:
+- Repositório: https://github.com/SergioGermanJr/ProjetoRoboticaC2
+- Arquivo: `js/app.js` (linhas 1-260)
+- Linguagem original: JavaScript com TensorFlow.js
+- Modelo: MobileNet v2 via Google Teachable Machine
+
+**Conversão para Python**:
+- Função: `executar_pipeline_c2()` em `main.py`
+- Mantém lógica original do C2
+- Emula predição do modelo MobileNet v2
+- Pode ser facilmente adaptada para usar webcam real com OpenCV
 
 ### Etapa 2: Engenharia de Prompt
 O prompt foi cuidadosamente estruturado para:

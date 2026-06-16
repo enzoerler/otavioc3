@@ -8,3 +8,13 @@
 2026-06-16 15:54:06,517 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
 2026-06-16 15:54:06,527 - INFO - LLM respondeu com sucesso | Latência: 2.01s | Tokens: 778
 2026-06-16 15:54:06,528 - INFO - Pipeline C3 executado com sucesso
+2026-06-16 16:12:41,902 - INFO - Cliente Groq inicializado com sucesso
+2026-06-16 16:12:41,903 - INFO - ================================================================================
+2026-06-16 16:12:41,903 - INFO - INICIANDO PIPELINE C3
+2026-06-16 16:12:41,903 - INFO - ================================================================================
+2026-06-16 16:12:41,903 - INFO - C2 Pipeline (CÓDIGO REAL CONVERTIDO): classe=Sushui, confiança=0.3597
+2026-06-16 16:12:41,903 - INFO -   Probabilidades: {'Sushui': 0.3597, 'Pizza': 0.1462, 'Hamburguer': 0.2489, 'Sorvete': 0.2452}
+2026-06-16 16:12:41,908 - INFO - Iniciando chamada à LLM via Groq...
+2026-06-16 16:12:44,175 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-16 16:12:44,185 - INFO - LLM respondeu com sucesso | Latência: 2.28s | Tokens: 854
+2026-06-16 16:12:44,187 - INFO - Pipeline C3 executado com sucesso
